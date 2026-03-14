@@ -1,0 +1,46 @@
+# Dependências
+node_modules/
+jspm_packages/
+
+# Construções / builds
+dist/
+build/
+out/
+.next/
+.nuxt/
+.cache/
+.temp/
+.tmp/
+coverage/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# IDEs / editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ambiente
+.env
+.env.*
+!.env.example
+
+# Testes
+jest-html-reporters-*.html
+jest-coverage/
+
+# Ferramentas diversas
+*.tsbuildinfo
+.cache-loader/
+.husky/_/
